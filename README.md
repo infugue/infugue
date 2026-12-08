@@ -5,9 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=infugue&color=red&label=✮&abbreviated=true" />
 </p>
 
-<img src="https://i.imgur.com/xVkJ8Oh.png" width="310px"> 
-
-
+<img src="https://i.imgur.com/xVkJ8Oh.png" width="310px">
 
 [新book](https://infugue.atabook.org/)&nbsp;&nbsp; ‎&nbsp;&nbsp;[fluffle](https://fluffle.cc/hibisil)&nbsp;&nbsp;‎𖹭&nbsp;&nbsp;‎[shared](https://fluffle.cc/johtrio)&nbsp;&nbsp;‎ [shared 2](https://fluffle.cc/compete)
 
@@ -45,11 +43,11 @@ read fluffle byi
 
 <img src="https://i.imgur.com/O0IGwon.jpeg" width="310px">
 
-MY SQUAD
-
 </p>
 
 <br>
 <br>
+
+MY SQUAD
 
 <img src="https://i.imgur.com/uFwaAEA.png" width="340px">
