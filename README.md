@@ -47,4 +47,9 @@ read fluffle byi
 
 MY SQUAD
 
+</p>
+
+<br>
+<br>
+
 <img src="https://i.imgur.com/uFwaAEA.png" width="340px">
